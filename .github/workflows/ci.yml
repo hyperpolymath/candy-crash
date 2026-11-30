@@ -45,7 +45,7 @@ jobs:
           bundler-cache: true
 
       - name: Set up Deno
-        uses: denoland/setup-deno@v2.0.2
+        uses: denoland/setup-deno@v2.0.5
         with:
           deno-version: v1.x
 
@@ -105,7 +105,7 @@ jobs:
           bundler-cache: true
 
       - name: Set up Deno
-        uses: denoland/setup-deno@v2.0.2
+        uses: denoland/setup-deno@v2.0.5
         with:
           deno-version: v1.x
 
