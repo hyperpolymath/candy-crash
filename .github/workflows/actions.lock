@@ -15,7 +15,7 @@ workflows:
         - 'actions/dependency-review-action@v5.0.0'
         - 'denoland/setup-deno@v2.0.2'
         - 'github/codeql-action@v4.39.3'
-        - 'ruby/setup-ruby@v1.310.0'
+        - 'ruby/setup-ruby@v1.345.0'
     '.github/workflows/codeql.yml':
         - 'actions/checkout@v7.0.1'
         - 'github/codeql-action@main'
@@ -139,8 +139,8 @@ dependencies:
         commit: 'sha1-e384daf6167a7a7567642d6a62060106244d2413'
         owner_id: 6759885
         repo_id: 1352485172
-    'ruby/setup-ruby@v1.310.0':
-        ref: 'v1.310.0'
-        commit: 'sha1-afeafc3d1ab54a631816aba4c914a0081c12ff2f'
+    'ruby/setup-ruby@v1.345.0':
+        ref: 'v1.345.0'
+        commit: 'sha1-145243922b4465b78e04dd66294782c7de45901f'
         owner_id: 210414
         repo_id: 231208785
