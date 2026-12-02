@@ -20,7 +20,6 @@ updates:
     labels:
       - "dependencies"
       - "ruby"
-      - "automated"
     commit-message:
       prefix: "chore(deps)"
       include: "scope"
@@ -70,8 +69,7 @@ updates:
       - "Hyperpolymath"
     labels:
       - "dependencies"
-      - "github-actions"
-      - "automated"
+      - "github_actions"
     commit-message:
       prefix: "chore(ci)"
       include: "scope"
@@ -90,7 +88,6 @@ updates:
     labels:
       - "dependencies"
       - "javascript"
-      - "automated"
     commit-message:
       prefix: "chore(deps)"
       include: "scope"
