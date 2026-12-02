@@ -16,7 +16,7 @@ jobs:
   estate-audit:
     runs-on: ubuntu-24.04
     steps:
-      - uses: actions/checkout@v4.4.0
+      - uses: actions/checkout@v7.0.1
       
       - name: Required Files Gate
         uses: hyperpolymath/proven-cicd-and-workflows/actions/required-files-check@main
