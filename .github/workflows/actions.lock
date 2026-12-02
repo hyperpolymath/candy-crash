@@ -5,28 +5,28 @@ version: 'v0.0.3'
 workflows:
     '.github/workflows/casket-pages.yml':
         - 'actions/cache@v6.1.0'
-        - 'actions/checkout@v6.0.2'
+        - 'actions/checkout@v7.0.1'
         - 'actions/configure-pages@v6.0.0'
         - 'actions/deploy-pages@v5.0.1'
         - 'actions/upload-pages-artifact@v5.0.0'
-        - 'haskell-actions/setup@v2.11.0'
+        - 'haskell-actions/setup@v2.12.1'
     '.github/workflows/ci.yml':
-        - 'actions/checkout@v6.0.2'
+        - 'actions/checkout@v7.0.1'
         - 'actions/dependency-review-action@v5.0.0'
         - 'denoland/setup-deno@v2.0.2'
         - 'github/codeql-action@v4.39.3'
-        - 'ruby/setup-ruby@v1.310.0'
+        - 'ruby/setup-ruby@v1.345.0'
     '.github/workflows/codeql.yml':
-        - 'actions/checkout@v6.0.2'
+        - 'actions/checkout@v7.0.1'
         - 'github/codeql-action@main'
     '.github/workflows/gleam-ci.yml':
         - 'actions/cache@v6.1.0'
-        - 'actions/checkout@v6.0.2'
+        - 'actions/checkout@v7.0.1'
         - 'erlef/setup-beam@v1.24.1'
     '.github/workflows/governance.yml': []
     '.github/workflows/hypatia-scan.yml': []
     '.github/workflows/jekyll-gh-pages.yml':
-        - 'actions/checkout@v6.0.2'
+        - 'actions/checkout@v7.0.1'
         - 'actions/configure-pages@v6.0.0'
         - 'actions/deploy-pages@v5.0.1'
         - 'actions/jekyll-build-pages@v1.0.13'
@@ -34,39 +34,29 @@ workflows:
     '.github/workflows/label-triage.yml': []
     '.github/workflows/labels.yml': []
     '.github/workflows/language-policy.yml':
-        - 'actions/checkout@v6.0.2'
+        - 'actions/checkout@v7.0.1'
     '.github/workflows/main-estate-audit.yml':
-        - 'actions/checkout@v4.4.0'
+        - 'actions/checkout@v7.0.1'
         - 'hyperpolymath/proven-cicd-and-workflows@main'
     '.github/workflows/mirror.yml': []
     '.github/workflows/push-email-notify.yml':
         - 'hyperpolymath/smtp-notify-action@v0.5.1'
     '.github/workflows/rescript-deno-ci.yml':
-        - 'actions/checkout@v6.0.2'
+        - 'actions/checkout@v7.0.1'
         - 'denoland/setup-deno@v2.0.2'
     '.github/workflows/scorecard.yml': []
     '.github/workflows/secret-scanner.yml': []
     '.github/workflows/workflow-linter.yml':
-        - 'actions/checkout@v4.1.1'
+        - 'actions/checkout@v7.0.1'
 dependencies:
     'actions/cache@v6.1.0':
         ref: 'v6.1.0'
         commit: 'sha1-55cc8345863c7cc4c66a329aec7e433d2d1c52a9'
         owner_id: 44036562
         repo_id: 215566462
-    'actions/checkout@v4.1.1':
-        ref: 'v4.1.1'
-        commit: 'sha1-b4ffde65f46336ab88eb53be808477a3936bae11'
-        owner_id: 44036562
-        repo_id: 197814629
-    'actions/checkout@v4.4.0':
-        ref: 'v4.4.0'
-        commit: 'sha1-11d5960a326750d5838078e36cf38b85af677262'
-        owner_id: 44036562
-        repo_id: 197814629
-    'actions/checkout@v6.0.2':
-        ref: 'v6.0.2'
-        commit: 'sha1-de0fac2e4500dabe0009e67214ff5f5447ce83dd'
+    'actions/checkout@v7.0.1':
+        ref: 'v7.0.1'
+        commit: 'sha1-3d3c42e5aac5ba805825da76410c181273ba90b1'
         owner_id: 44036562
         repo_id: 197814629
     'actions/configure-pages@v6.0.0':
@@ -74,9 +64,9 @@ dependencies:
         commit: 'sha1-45bfe0192ca1faeb007ade9deae92b16b8254a0d'
         owner_id: 44036562
         repo_id: 513659658
-    'actions/dependency-review-action@v5.0.0':
-        ref: 'v5.0.0'
-        commit: 'sha1-a1d282b36b6f3519aa1f3fc636f609c47dddb294'
+    'actions/dependency-review-action@v5.0.1':
+        ref: 'v5.0.1'
+        commit: 'sha1-bbc44d14a204704ccc493733616cd1e93a0321ec'
         owner_id: 44036562
         repo_id: 476372928
     'actions/deploy-pages@v5.0.1':
@@ -121,9 +111,9 @@ dependencies:
         commit: 'sha1-33d7b85da1a04171e211befe2c739303b9a4c066'
         owner_id: 9919
         repo_id: 259445878
-    'haskell-actions/setup@v2.11.0':
-        ref: 'v2.11.0'
-        commit: 'sha1-cd0d9bdd65b20557f41bea4dbe43d0b5fbbfe553'
+    'haskell-actions/setup@v2.12.1':
+        ref: 'v2.12.1'
+        commit: 'sha1-0f8e8c99d88aeb3fbfd523f1ef2c6f762d10d64d'
         owner_id: 75048950
         repo_id: 623796603
     'hyperpolymath/deed-ecosystem@f9d999b60cb5f383679ea19912bcdc49c944973a':
@@ -149,8 +139,8 @@ dependencies:
         commit: 'sha1-e384daf6167a7a7567642d6a62060106244d2413'
         owner_id: 6759885
         repo_id: 1352485172
-    'ruby/setup-ruby@v1.310.0':
-        ref: 'v1.310.0'
-        commit: 'sha1-afeafc3d1ab54a631816aba4c914a0081c12ff2f'
+    'ruby/setup-ruby@v1.345.0':
+        ref: 'v1.345.0'
+        commit: 'sha1-145243922b4465b78e04dd66294782c7de45901f'
         owner_id: 210414
         repo_id: 231208785
