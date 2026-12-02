@@ -4,6 +4,7 @@ Owner and maintainer of candy-crash
 --------------------------------------------------
 
 * Jonathan D.A. Jewell (@hyperpolymath) — repository owner and lead maintainer.
+* Organisation: catachresis-colloquium (this repository is catachresis-colloquium/candy-crash).
 * Every change to this repository is reviewed and merged by @hyperpolymath,
   including dependency bumps and CI workflow edits.
 * Direct pushes to the default branch are limited to the owner; all other
