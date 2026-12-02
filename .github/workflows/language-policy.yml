@@ -18,7 +18,7 @@ jobs:
   check:
     runs-on: ubuntu-24.04
     steps:
-      - uses: actions/checkout@v6.0.2
+      - uses: actions/checkout@v7.0.1
       - name: Enforce language policies
         run: |
           # Block new Python files (except SaltStack)
